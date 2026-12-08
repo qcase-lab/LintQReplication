@@ -14,3 +14,5 @@ Verify output:
 - Found mattepalte/qiskit@0.0.1
 - Found mattepalte/qlint@0.0.1
 - Found mattepalte/qlint-tests@0.0.0
+
+Run LintQ on given data set: buggy_files. This is the bugs4Q dataset.
